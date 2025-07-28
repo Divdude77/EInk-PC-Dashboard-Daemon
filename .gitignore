@@ -1,0 +1,61 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+out/
+TestResults/
+*.log
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vscode/
+
+# Rider-specific
+.idea/
+
+# VS (Code)
+.vs/
+.vscode/
+*.code-workspace
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# DotCover
+*.dotCover
+
+# .NET Core
+*.db
+*.DS_Store
+*.pdb
+*.deps.json
+
+# Global ignore
+*.bak
+*.tmp
+*.old
+*.orig
+
+# Secrets
+secrets.json
+*.key
+
+# Publish
+*.publish.xml
+*.pubxml
+*.PublishProfiles/
+
+# Others
+.env
