@@ -109,7 +109,7 @@ sequenceDiagram
     Note over D,E: Open candidate at 115200 baud
     E-->>D: READY
     D->>E: OK
-    Note over D,E: Close probe connection; select port
+    Note over D,E: Close probe connection and select port
     Note over D: Set read timeout to 2500 ms
     Note over D,E: Reopen selected port
     loop Telemetry cycle
@@ -119,7 +119,7 @@ sequenceDiagram
             E-->>D: OK
             Note over D: Reset missed ACK count
         else Missing or invalid acknowledgement
-            Note over D: Increment count; rediscover after 3
+            Note over D: Increment count and rediscover after 3
         end
         Note over D: Wait 2 seconds after ACK handling
     end
